@@ -12,7 +12,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const aiSummaryDisplay = document.getElementById("ai-summary");
   const cityChipsContainer = document.getElementById("city-chips");
 
-  const API_KEY = "ce6c9c9b26100ce05ffcbf9964c2f4fc";
+  const API_KEY = //your api key
 
   // Unit toggle
   let currentUnit = localStorage.getItem("tempUnit") || "C";
