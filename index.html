@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App - AI Powered</title>
+    <link rel="stylesheet" href="styles_new.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Hero Section -->
+      <div class="hero-section">
+        <h1>Weather Forecast</h1>
+        <p class="hero-subtitle">Powered by AI • Real-time Insights</p>
+      </div>
+
+      <!-- Search & Controls -->
+      <div class="search-wrapper">
+        <div class="search-container">
+          <input
+            type="text"
+            id="city-input"
+            placeholder="Search cities..."
+            class="search-input"
+            autocomplete="off"
+          />
+          <button id="get-weather-btn" class="search-btn">
+            <span>Search</span>
+          </button>
+        </div>
+
+        <!-- Recents & Favorites Chips -->
+        <div id="city-chips" class="city-chips"></div>
+
+        <!-- Unit Toggle -->
+        <div class="unit-toggle">
+          <button id="celsius-btn" class="unit-btn active" data-unit="C">
+            °C
+          </button>
+          <button id="fahrenheit-btn" class="unit-btn" data-unit="F">°F</button>
+        </div>
+      </div>
+
+      <!-- Error Message -->
+      <p id="error-message" class="hidden error-msg">
+        ⚠ City not found. Please try again.
+      </p>
+
+      <!-- Weather Info -->
+      <div id="weather-info" class="hidden">
+        <!-- AI Insight Card -->
+        <div class="ai-insight-card">
+          <div class="ai-header">
+            <span class="ai-badge">✨ AI Insight</span>
+          </div>
+          <p id="ai-summary" class="ai-text">Analyzing weather patterns...</p>
+        </div>
+
+        <!-- Current Weather - Hero Card -->
+        <div class="current-weather">
+          <div class="weather-main">
+            <h2 id="city-name"></h2>
+            <p id="temperature" class="temp-display"></p>
+            <p id="description" class="weather-description"></p>
+          </div>
+          <div class="weather-metrics-compact">
+            <div class="metric">
+              <span class="label">Feels Like</span>
+              <span id="feels-like" class="value">--°</span>
+            </div>
+            <div class="metric">
+              <span class="label">Humidity</span>
+              <span id="humidity" class="value">--%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Metrics Grid -->
+        <div class="metrics-grid">
+          <div class="metric-card">
+            <div class="metric-icon">💨</div>
+            <div class="metric-info">
+              <span class="metric-label">Wind Speed</span>
+              <span id="wind-speed" class="metric-value">-- km/h</span>
+            </div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-icon">💧</div>
+            <div class="metric-info">
+              <span class="metric-label">Humidity</span>
+              <span id="humidity-detailed" class="metric-value">--%</span>
+            </div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-icon">☀️</div>
+            <div class="metric-info">
+              <span class="metric-label">UV Index</span>
+              <span id="uv-index" class="metric-value">--</span>
+            </div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-icon">🌅</div>
+            <div class="metric-info">
+              <span class="metric-label">Sunrise</span>
+              <span id="sunrise-time" class="metric-value">--:--</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- AQI Section -->
+        <div class="aqi-section">
+          <h3>Air Quality</h3>
+          <div id="aqi-display" class="aqi-display-box"></div>
+        </div>
+
+        <!-- Hourly Forecast -->
+        <div class="hourly-section">
+          <h3>Next 24 Hours</h3>
+          <div id="hourly-forecast" class="hourly-list"></div>
+        </div>
+
+        <!-- 5-Day Forecast -->
+        <div class="daily-section">
+          <h3>5-Day Forecast</h3>
+          <div id="daily-forecast" class="daily-grid"></div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

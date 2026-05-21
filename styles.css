@@ -1,0 +1,200 @@
+/* styles.css */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #121212;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.container {
+  background-color: #1e1e1e;
+  padding: 20px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 900px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+h3 {
+  margin-top: 25px;
+  margin-bottom: 15px;
+  font-size: 18px;
+  color: #6200ea;
+}
+
+.input-container {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  gap: 10px;
+}
+
+input[type="text"] {
+  flex: 1;
+  padding: 10px;
+  background-color: #333333;
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+  outline: none;
+}
+
+button {
+  width: 120px;
+  padding: 10px;
+  background-color: #6200ea;
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #3700b3;
+}
+
+.hidden {
+  display: none;
+}
+
+.error-msg {
+  color: #ff5722;
+  margin-top: 15px;
+}
+
+#weather-info {
+  margin-top: 20px;
+}
+
+.current-weather {
+  background-color: #272727;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.current-weather h2 {
+  margin-bottom: 10px;
+  font-size: 24px;
+}
+
+.current-weather p {
+  margin: 8px 0;
+}
+
+/* AQI Section */
+.aqi-section {
+  background-color: #272727;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+#aqi-display {
+  padding: 15px;
+  background-color: #333333;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+/* Hourly Forecast */
+.hourly-section {
+  margin-bottom: 20px;
+}
+
+.hourly-list {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 15px;
+  background-color: #272727;
+  border-radius: 8px;
+}
+
+.hourly-item {
+  min-width: 100px;
+  background-color: #333333;
+  padding: 12px;
+  border-radius: 5px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.hourly-item .time {
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #6200ea;
+}
+
+.hourly-item .temp {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.hourly-item .desc {
+  font-size: 12px;
+  color: #aaaaaa;
+}
+
+/* Daily Forecast */
+.daily-section {
+  margin-bottom: 20px;
+}
+
+.daily-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+  padding: 15px;
+  background-color: #272727;
+  border-radius: 8px;
+}
+
+.daily-item {
+  background-color: #333333;
+  padding: 15px;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.daily-item .date {
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #6200ea;
+}
+
+.daily-item .temp-range {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.daily-item .min-temp {
+  color: #4fc3f7;
+}
+
+.daily-item .max-temp {
+  color: #ff6b6b;
+}
+
+.daily-item .desc {
+  font-size: 13px;
+  color: #aaaaaa;
+  margin-top: 8px;
+}
